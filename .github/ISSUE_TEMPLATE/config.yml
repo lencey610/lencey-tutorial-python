@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discussions
+    url: https://github.com/lencey610/lencey-tutorial-python/discussions
+    about: Ask questions and discuss ideas here.
+  - name: 🔒 Security Report
+    url: https://github.com/lencey610/lencey-tutorial-python/security/advisories/new
+    about: Report a security vulnerability privately.
+
